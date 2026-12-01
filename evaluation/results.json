@@ -1,0 +1,74 @@
+[
+  {
+    "experiment": "Experiment 1: TF-IDF Text Matching",
+    "num_lost": 10,
+    "num_found": 12,
+    "num_pairs": 120,
+    "latency_ms": 15.34,
+    "precision_at_1": 0.8,
+    "recall_at_1": 0.8,
+    "precision_at_3": 0.3,
+    "recall_at_3": 0.9,
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "threshold": 0.35,
+    "confusion_matrix": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 10,
+      "tn": 110
+    },
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "false_positive_rate": 0.0
+  },
+  {
+    "experiment": "Experiment 2: Sentence Transformer (all-MiniLM-L6-v2)",
+    "num_lost": 10,
+    "num_found": 12,
+    "num_pairs": 120,
+    "latency_ms": 202.33,
+    "precision_at_1": 0.9,
+    "recall_at_1": 0.9,
+    "precision_at_3": 0.3333,
+    "recall_at_3": 1.0,
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "tp": 10,
+      "fp": 8,
+      "fn": 0,
+      "tn": 102
+    },
+    "precision": 0.5556,
+    "recall": 1.0,
+    "f1_score": 0.7143,
+    "false_positive_rate": 0.0727
+  },
+  {
+    "experiment": "Experiment 3: Multimodal (SBERT + CLIP + Metadata)",
+    "num_lost": 10,
+    "num_found": 12,
+    "num_pairs": 120,
+    "latency_ms": 1228.23,
+    "precision_at_1": 0.9,
+    "recall_at_1": 0.9,
+    "precision_at_3": 0.3333,
+    "recall_at_3": 1.0,
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "threshold": 0.5,
+    "confusion_matrix": {
+      "tp": 10,
+      "fp": 14,
+      "fn": 0,
+      "tn": 96
+    },
+    "precision": 0.4167,
+    "recall": 1.0,
+    "f1_score": 0.5882,
+    "false_positive_rate": 0.1273
+  }
+]

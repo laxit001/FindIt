@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# Local database & uploaded media
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/uploads/
+
+# Environment variables
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
